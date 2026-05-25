@@ -1,0 +1,9 @@
+venv/
+.env
+__pycache__/
+*.pyc
+bootstrap_transcripts.json
+results/raw/
+audio/open_datasets/
+*.parquet
+.DS_Store

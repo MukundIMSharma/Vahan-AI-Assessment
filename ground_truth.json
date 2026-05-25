@@ -1,0 +1,171 @@
+{
+  "description": "Ground truth for ASR benchmark — 18 recordings of Bangalore locality names in natural Hinglish speech",
+  "conditions": {
+    "clean": "Recorded in quiet indoor environment",
+    "bg_noise": "Recorded with background traffic / street noise"
+  },
+  "samples": [
+    {
+      "id": "s01",
+      "file": "Standard recording 1.mp3",
+      "path": "audio/Data set voice recording/Standard recording 1.mp3",
+      "locality": "Rajajinagar",
+      "condition": "clean",
+      "expected_transcript": "Rajajinagar mein mera ghar hai",
+      "notes": "Bootstrap: 'Rajaji Nagar's past is my house location'"
+    },
+    {
+      "id": "s02",
+      "file": "Standard recording 2.mp3",
+      "path": "audio/Data set voice recording/Standard recording 2.mp3",
+      "locality": "Hebbal",
+      "condition": "clean",
+      "expected_transcript": null,
+      "notes": "Deepgram: 'हेब्ल में रहता हूं' — corrected from Majestic to Hebbal"
+    },
+    {
+      "id": "s03",
+      "file": "Standard recording 3.mp3",
+      "path": "audio/Data set voice recording/Standard recording 3.mp3",
+      "locality": "Yelahanka",
+      "condition": "clean",
+      "expected_transcript": null,
+      "notes": "AssemblyAI: 'येलाहंका साइड से आना पड़ता है' — corrected from Jayanagar to Yelahanka. Deepgram drops the locality."
+    },
+    {
+      "id": "s04",
+      "file": "Standard recording 4.mp3",
+      "path": "audio/Data set voice recording/Standard recording 4.mp3",
+      "locality": "Indiranagar",
+      "condition": "clean",
+      "expected_transcript": null,
+      "notes": "Bootstrap unclear — needs user verification"
+    },
+    {
+      "id": "s05",
+      "file": "Standard recording 5.mp3",
+      "path": "audio/Data set voice recording/Standard recording 5.mp3",
+      "locality": "HSR Layout",
+      "condition": "clean",
+      "expected_transcript": "HSR Layout mein thoda traffic issue hai",
+      "notes": "Bootstrap: 'HCR layout may be a bit trafika issue'"
+    },
+    {
+      "id": "s06",
+      "file": "Standard recording 6.mp3",
+      "path": "audio/Data set voice recording/Standard recording 6.mp3",
+      "locality": "BTM Layout",
+      "condition": "clean",
+      "expected_transcript": null,
+      "notes": "Bootstrap: 'BTN layout' — likely BTM Layout"
+    },
+    {
+      "id": "s07",
+      "file": "Standard recording 7.mp3",
+      "path": "audio/Data set voice recording/Standard recording 7.mp3",
+      "locality": "Majestic",
+      "condition": "clean",
+      "expected_transcript": null,
+      "notes": "Deepgram boosted: 'Majestic के पास रहता' — corrected from Whitefield to Majestic"
+    },
+    {
+      "id": "s08",
+      "file": "Standard recording 8.mp3",
+      "path": "audio/Data set voice recording/Standard recording 8.mp3",
+      "locality": "Silk Board",
+      "condition": "clean",
+      "expected_transcript": "Silk Board ke side mein bahut traffic hai",
+      "notes": "Bootstrap: 'The board is in the side, now it is very traffic'"
+    },
+    {
+      "id": "s09",
+      "file": "rec1.mp3",
+      "path": "audio/Data set voice recording/rec1.mp3",
+      "locality": "Koramangala",
+      "condition": "clean",
+      "expected_transcript": "Koramangala side mein mera office hai",
+      "notes": "Bootstrap: 'Kura Mangala side may hit at the home office'"
+    },
+    {
+      "id": "s10",
+      "file": "rec2.mp3",
+      "path": "audio/Data set voice recording/rec2.mp3",
+      "locality": "Indiranagar",
+      "condition": "clean",
+      "expected_transcript": "Indiranagar mein job ke liye aa sakta hoon",
+      "notes": "Bootstrap: 'Dhranagar mein hallakin job keliye'"
+    },
+    {
+      "id": "s11",
+      "file": "rec3.mp3",
+      "path": "audio/Data set voice recording/rec3.mp3",
+      "locality": "Whitefield",
+      "condition": "clean",
+      "expected_transcript": null,
+      "notes": "Deepgram: 'Whitefield के पास भी room' — corrected from Marathahalli to Whitefield"
+    },
+    {
+      "id": "s12",
+      "file": "rec4.mp3",
+      "path": "audio/Data set voice recording/rec4.mp3",
+      "locality": "Electronic City",
+      "condition": "clean",
+      "expected_transcript": "Electronic City mein rehna aur night shift banana",
+      "notes": "Bootstrap: 'electronic siti me rathnau or night shift bikar lathnau'"
+    },
+    {
+      "id": "s13",
+      "file": "rec5.mp3",
+      "path": "audio/Data set voice recording/rec5.mp3",
+      "locality": "Yelahanka",
+      "condition": "clean",
+      "expected_transcript": null,
+      "notes": "Bootstrap: 'Tali side' — needs user verification"
+    },
+    {
+      "id": "s14",
+      "file": "rec6.mp3",
+      "path": "audio/Data set voice recording/rec6.mp3",
+      "locality": "Jayanagar",
+      "condition": "clean",
+      "expected_transcript": null,
+      "notes": "Bootstrap base: 'bhi jayanagar me hushar' — corrected from initial Peenya guess. VERIFY with user."
+    },
+    {
+      "id": "s15",
+      "file": "Standard recording 9.mp3",
+      "path": "audio/Data set voice recording/Bg Noice/Standard recording 9.mp3",
+      "locality": "Sarjapur",
+      "condition": "bg_noise",
+      "expected_transcript": "Sarjapur Road side mein room chahiye, koi jaanta hai kya",
+      "notes": "Bootstrap: 'Sarajpur Road Sideway Room'"
+    },
+    {
+      "id": "s16",
+      "file": "Standard recording 10.mp3",
+      "path": "audio/Data set voice recording/Bg Noice/Standard recording 10.mp3",
+      "locality": "Bommanahalli",
+      "condition": "bg_noise",
+      "expected_transcript": null,
+      "notes": "Bootstrap: 'Bhumali' — likely Bommanahalli"
+    },
+    {
+      "id": "s17",
+      "file": "Standard recording 11.mp3",
+      "path": "audio/Data set voice recording/Bg Noice/Standard recording 11.mp3",
+      "locality": "KR Puram",
+      "condition": "bg_noise",
+      "expected_transcript": null,
+      "notes": "Deepgram: 'K R पूरम side से बोल रहा हूं' — corrected from Hebbal to KR Puram"
+    },
+    {
+      "id": "s18",
+      "file": "Standard recording 13.mp3",
+      "path": "audio/Data set voice recording/Bg Noice/Standard recording 13.mp3",
+      "locality": "Yeshwanthpur",
+      "condition": "bg_noise",
+      "expected_transcript": "Yeshwanthpur ke paas mera gaon hai, station bhi paas hai",
+      "notes": "Bootstrap: 'Geeshwantpur's past village is an area, and station is nearby'"
+    }
+  ]
+}
